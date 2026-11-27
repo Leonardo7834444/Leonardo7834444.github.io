@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔥 Innovando a través de la Química</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- INICIO -->
+  <header>
+    <h1>🔥 ¡Llamas de Colores! 🔥</h1>
+    <p>Innovando a través de la Química - Un experimento para pequeños científicos</p>
+  </header>
+
+  <!-- LABORATORIO VIRTUAL -->
+  <section id="laboratorio">
+    <h2>🧪 Elige una sal y mira qué color sale</h2>
+    <div class="botones">
+      <button class="sal" data-color="#b26cff" data-nombre="Cloruro de Potasio (KCl)" data-explica="Sus electrones emiten luz violeta de alta energía a 404 nm. ¡Como un rayo morado!">💜 Potasio</button>
+      <button class="sal" data-color="#00ff88" data-nombre="Cloruro Cúprico (CuCl₂·2H₂O)" data-explica="El cobre brilla en verde-azul. Primero pierde sus moléculas de agua por el calor. ¡Como las luces de una fiesta!">💚 Cobre</button>
+      <button class="sal" data-color="#ffd700" data-nombre="Cloruro de Sodio (NaCl)" data-explica="El sodio emite un amarillo intenso a 589 nm. ¡Es la sal de cocina!">💛 Sodio</button>
+      <button class="sal" data-color="#9bd4ff" data-nombre="Cloruro de Magnesio (MgCl₂·6H₂O)" data-explica="El magnesio emite luz ultravioleta que no vemos. ¡La llama se ve casi azul normal por la combustión!">💙 Magnesio</button>
+      <button class="sal" data-color="#ff4d4d" data-nombre="Cloruro de Litio (LiCl)" data-explica="El litio emite un rojo profundo a 671 nm. ¡Como una fogata de película!">❤️ Litio</button>
+      <button class="sal" data-color="#ff8800" data-nombre="Cloruro de Calcio (CaCl₂)" data-explica="El calcio da un naranja rojizo a 606 nm. ¡Como el atardecer!">🧡 Calcio</button>
+    </div>
+
+    <div id="mechero">
+      <div id="llama"></div>
+      <div id="mechero-base"></div>
+    </div>
+
+    <div id="info-sal">
+      <h3>Selecciona una sal 👆</h3>
+      <p>Aquí aparecerá el color y la explicación.</p>
+    </div>
+  </section>
+
+  <!-- EXPLICACIÓN PARA NIÑOS -->
+  <section id="explicacion">
+    <h2>🤔 ¿Por qué cambian de color?</h2>
+    <p>Imagina que los átomos son <strong>niños jugando en una escalera</strong>. Cuando les das calor (energía), ¡saltan a un escalón más alto! Pero no pueden quedarse ahí, y al bajar <strong>sueltan luz</strong> de un color. Cada átomo suelta un color distinto. ¡Por eso hay llamas de colores!</p>
+    <p style="margin-top: 15px; font-size: 0.9rem; color: #ffe066;"><em>(Haz clic en cada cuadro para descubrir más secretos 👇)</em></p>
+
+    <div class="etapas">
+      <div class="etapa" onclick="abrirModal('disolucion')">
+        <span>1️⃣</span>
+        <h4>Disolución</h4>
+        <p>El alcohol disuelve la sal y arrastra los átomos a la llama.</p>
+      </div>
+      <div class="etapa" onclick="abrirModal('atomizacion')">
+        <span>2️⃣</span>
+        <h4>Atomización</h4>
+        <p>Los enlaces se rompen y los átomos quedan libres en el fuego.</p>
+      </div>
+      <div class="etapa" onclick="abrirModal('excitacion')">
+        <span>3️⃣</span>
+        <h4>Excitación</h4>
+        <p>Los electrones absorben calor y saltan a un nivel más alto.</p>
+      </div>
+      <div class="etapa" onclick="abrirModal('emision')">
+        <span>4️⃣</span>
+        <h4>Emisión</h4>
+        <p>Al bajar, liberan energía en forma de luz de color.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VENTANA MODAL (POP-UP) -->
+  <div id="modal-quimica" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar" onclick="cerrarModal()">&times;</span>
+      <h3 id="modal-titulo">Título</h3>
+      <p id="modal-texto">Texto...</p>
+    </div>
+  </div>
+
+  <!-- QUIZ -->
+  <section id="quiz">
+    <h2>🎯 ¡Ponte a prueba!</h2>
+    <div id="pregunta-contenedor">
+      <p id="pregunta"></p>
+      <div id="opciones"></div>
+      <p id="mensaje-quiz"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Equipo: Juan José Mireles, Leonardo Aguilar, Manuel Alejandro Hernández, Leonardo Jaret Sotelo, Asriel Cantú</p>
+    <p>Docente: Dra. María Teresa Maldonado Sada | Fundamentos de Química</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
